@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../Arduino/signal_generator_DDS"
+		},
+		{
+			"name": "esp-lowcode-matter",
+			"path": "../../../../esp/esp-lowcode-matter"
+		}
+	],
+	"settings": {
+		"python.autoComplete.extraPaths": [
+			"c:\\Users\\user\\.vscode\\extensions\\keysight.opentap-python-0.1.0\\out\\pythonStubs"
+		]
+	}
+}
